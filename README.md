@@ -74,7 +74,4 @@
   </a>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=guldasahmet&show_icons=true&hide_border=true" alt="GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guldasahmet&layout=compact&hide_border=true" alt="Top languages" height="150"/>
-</p>
+
