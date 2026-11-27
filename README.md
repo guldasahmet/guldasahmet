@@ -10,7 +10,7 @@
 <p align="left">
   4th-year Computer Engineering student at <strong>Bursa Technical University</strong>, aiming for the <strong>defense industry</strong>.<br>
   I build things close to the metal — onboard computers, real-time vision pipelines, and the C/Python glue that ties hardware and AI together.<br>
-  Currently an <strong>Embedded / Edge AI intern at SpikEdge</strong> (BTÜ-İMEP long-term internship).
+  Currently an <strong>Embedded / Edge AI intern at SpikEdge</strong> (long-term internship).
 </p>
 
 <br>
