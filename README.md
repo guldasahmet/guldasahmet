@@ -1,32 +1,34 @@
-# Ahmet Güldaş
+<h1 align="center">Hi, I'm Ahmet Güldaş 👋</h1>
+<h3 align="center">Embedded Systems &amp; Edge AI · Computer Engineering at Bursa Technical University</h3>
+<p align="center"><a href="https://www.linkedin.com/in/ahmet-guldas/">LinkedIn</a> · Bursa, Türkiye · Class of 2027</p>
 
-**Embedded Systems & Edge AI** · Bursa Technical University · Computer Engineering, Class of 2027
+I'm a final-year Computer Engineering student interested in aerospace and defense. I write C, C++ and Python for systems that connect cameras, edge accelerators and microcontrollers.
 
-I build camera systems on embedded Linux. I measure how long a device takes to produce its first result, how steadily it processes video and how much power it draws under load.
+One question I worked on at **Spikedge** was how quickly a camera could deliver its first result after power-on. On a Jetson Orin Nano, I brought that time down from **38 seconds to about 5.7 seconds**.
 
-## Selected work at Spikedge
+## 🚀 What I’m working on
 
-These case studies share measured results and frames from my demos. The implementation stays private.
+- ⚡ **[Jetson Fast Boot](https://github.com/guldasahmet/jetson-fast-boot-demo)** · Measuring cold starts from the power button to the first inference on a live camera frame.
+- 🌡️ **[Thermal Super-Resolution](https://github.com/guldasahmet/thermal-super-resolution-demo)** · Upscaling thermal video from 640 × 480 to 1280 × 960 at 25 FPS on Raspberry Pi 5 and DEEPX.
+- 🎥 **[4K on Jetson AGX Orin](https://github.com/guldasahmet/jetson-4k-demo)** · Processing 4K video at 30 FPS while streaming to a browser over WebRTC.
+- 🎛️ **[Pan-Tilt Demo](https://github.com/guldasahmet/pan-tilt-demo)** · Testing a thermal camera on a moving platform with a warm cup as the test object.
 
-| Project | What I measured or demonstrated |
-| --- | --- |
-| [Jetson Orin Nano · Fast boot](https://github.com/guldasahmet/jetson-fast-boot-demo) | Reduced power-on to first inference from about 38 s to 5.7 s with a live camera. |
-| [Thermal super-resolution](https://github.com/guldasahmet/thermal-super-resolution-demo) | Upscaled 640 × 480 video to 1280 × 960 at 25 FPS on a Raspberry Pi 5 with DEEPX. |
-| [Jetson AGX Orin · 4K](https://github.com/guldasahmet/jetson-4k-demo) | Processed 3840 × 2160 frames at 30 FPS while streaming over WebRTC. |
-| [Thermal camera · Pan-tilt](https://github.com/guldasahmet/pan-tilt-demo) | Demonstrated a physical camera platform with a warm cup in a bench test. |
+## 🏆 Highlights
 
-[![Thermal camera bench demo](https://raw.githubusercontent.com/guldasahmet/pan-tilt-demo/main/docs/assets/bench.jpg)](https://github.com/guldasahmet/pan-tilt-demo)
+**BTÜ-POYRAZ · TEKNOFEST Fighter UAV finalist in 2025 and 2026**<br>
+I joined the team in 2024 and served as software captain from September 2025 to September 2026. I helped move vision processing from the ground station to a Raspberry Pi 5 with Hailo-8 onboard the aircraft.
 
-## Public code
+**[İHA-NET](https://github.com/guldasahmet/iha-net) · Third place at the Digital Earthquake Solutions Hackathon**<br>
+My team built a prototype for emergency communication when local networks are down.
 
-- [Drone Bird Control UI](https://github.com/guldasahmet/drone-bird-control-ui) · Single-camera and [dual-camera](https://github.com/guldasahmet/drone-bird-control-ui/tree/feature/dual-camera-ui) applications on Raspberry Pi 5 and Hailo-8.
-- [Phone Detection UI](https://github.com/guldasahmet/phone-detection-ui) · GTK application with a native C++ GStreamer overlay.
-- [NetProbe](https://github.com/guldasahmet/netprobe-udp-file-transfer) · UDP file transfer, packet interoperability tests and experiments with simulated loss.
-- [İHA-NET](https://github.com/guldasahmet/iha-net) · A team prototype for emergency communications. Third place at the Digital Earthquake Solutions Hackathon.
-- [LoPy4 network monitoring](https://github.com/guldasahmet/ag-kesinti-tahmini) · Wireless link measurements and outage prediction.
+## 🔧 Tech stack
 
-## BTÜ-POYRAZ
+- **Languages** · C, C++, Python
+- **Embedded systems** · Linux, UEFI, STM32, UART, CAN, MAVLink
+- **Edge platforms** · NVIDIA Jetson, Raspberry Pi, Hailo-8, DEEPX
+- **Computer vision** · PyTorch, ONNX, TensorRT, OpenCV, GStreamer
 
-I joined the software team in 2024 and served as software captain from September 2025 to September 2026. We reached the TEKNOFEST Fighter UAV finals in 2025 and 2026. I worked on moving vision processing from the ground station to an onboard computer.
+## 🎯 Explore my code
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ahmet-guldas/)
+- **Camera applications** · [Drone Bird Control UI](https://github.com/guldasahmet/drone-bird-control-ui) · [Dual-camera branch](https://github.com/guldasahmet/drone-bird-control-ui/tree/feature/dual-camera-ui) · [Phone Detection UI](https://github.com/guldasahmet/phone-detection-ui)
+- **Networking** · [NetProbe UDP experiments](https://github.com/guldasahmet/netprobe-udp-file-transfer) · [LoPy4 network monitoring](https://github.com/guldasahmet/ag-kesinti-tahmini)
