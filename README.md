@@ -14,7 +14,7 @@ Final-year Computer Engineering student focused on embedded Linux and real-time 
 
 ## 🏆 Highlights
 
-**BTÜ-POYRAZ · TEKNOFEST Fighter UAV finalist, 2025 and 2026**<br>
+**BTU-POYRAZ · TEKNOFEST Fighter UAV finalist, 2025 and 2026**<br>
 Software team member from September 2024 and software captain from September 2025 to September 2026. The team moved vision processing from the ground station to an onboard Raspberry Pi 5 with Hailo-8.
 
 **[İHA-NET](https://github.com/guldasahmet/iha-net) · Third place, Digital Earthquake Solutions Hackathon**<br>
@@ -38,6 +38,7 @@ A team prototype for sharing location and assistance requests during network out
 <p>
   <img src="https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=flat&logo=nvidia&logoColor=white" alt="NVIDIA Jetson"/>
   <img src="https://img.shields.io/badge/Hailo--8-0A2540?style=flat" alt="Hailo-8"/>
+  <img src="https://img.shields.io/badge/DEEPX-175A78?style=flat" alt="DEEPX"/>
   <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat&logoColor=black" alt="YOLO"/>
   <img src="https://img.shields.io/badge/MAVLink-1E90FF?style=flat" alt="MAVLink"/>
   <img src="https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white" alt="WebRTC"/>
@@ -47,5 +48,6 @@ A team prototype for sharing location and assistance requests during network out
 
 ## 🎯 Projects and demos
 
+- **Edge device power measurement** · A two-person project comparing external DC power measurements with onboard sensor readings during idle and inference workloads.
 - **Camera demos** · [Drone Bird Control UI](https://github.com/guldasahmet/drone-bird-control-ui-demo) · [Phone Detection UI](https://github.com/guldasahmet/phone-detection-ui-demo)
 - **Networking** · [NetProbe UDP experiments](https://github.com/guldasahmet/netprobe-udp-file-transfer) · [LoPy4 network monitoring](https://github.com/guldasahmet/ag-kesinti-tahmini)
