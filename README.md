@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ahmet Güldaş 👋</h1>
 <h3 align="center">Embedded Systems &amp; Edge AI</h3>
-<p align="center">Computer Engineering · Bursa Technical University · Class of 2027<br>
+<p align="center">Computer Engineering · Bursa Technical University · Expected graduation in June 2027<br>
 <a href="https://www.linkedin.com/in/ahmet-guldas/">LinkedIn</a> · Bursa, Türkiye</p>
 
 Final-year Computer Engineering student focused on embedded Linux and real-time computer vision for aerospace and industrial applications. Engineering interests include Linux startup, on-device inference and camera integration under power and latency constraints.
