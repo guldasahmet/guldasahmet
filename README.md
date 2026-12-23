@@ -10,7 +10,7 @@ Final-year Computer Engineering student focused on embedded Linux and real-time 
 - **[Jetson Orin Nano · Fast boot](https://github.com/guldasahmet/jetson-fast-boot-demo)** — Time from power-on to first inference fell from about 38 seconds to 5.7 seconds with a live camera.
 - **[Thermal super-resolution](https://github.com/guldasahmet/thermal-super-resolution-demo)** — Raspberry Pi 5 and DEEPX sustained 25 FPS while upscaling thermal video from 640 × 480 to 1280 × 960.
 - **[Jetson AGX Orin · 4K video](https://github.com/guldasahmet/jetson-4k-demo)** — Native 4K processing sustained 30 FPS during live WebRTC streaming.
-- **[Thermal camera · Pan-tilt](https://github.com/guldasahmet/pan-tilt-demo)** — A bench demonstration shows the camera platform and live thermal feed side by side.
+- **[Thermal camera · Pan-tilt](https://github.com/guldasahmet/pan-tilt-demo)** — A motorized camera platform tracks a hot target in live thermal video, with detection and control running on a Jetson Orin Nano.
 
 ## 🏆 Highlights
 
